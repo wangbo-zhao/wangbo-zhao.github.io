@@ -27,6 +27,7 @@ Beyond research, I am an amateur athlete specializing in the 400 meters (persona
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Two papers accepted to AAAI 2027.
 - *2026.09*: &nbsp;🎉🎉 Four papers accepted to NeurIPS 2026.
 - *2026.04*: &nbsp;🎉🎉 One paper accepted to ACL 2026.
 - *2026.03*: &nbsp;🎉🎉 I am invited to give a talk at the the CUHK(SZ).

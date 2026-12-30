@@ -15,8 +15,14 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
-<span class='anchor' id='about-me'></span>
-I am a Postdoctoral Fellow at The Hong Kong University of Science and Technology (HKUST), working with Prof. <a href='https://www.cse.ust.hk/~weiwa/index.html'>Wei Wang</a>. I received my Ph.D. from the School of Computing, National University of Singapore (NUS) in March 2026, where I was advised by Prof. <a href='https://www.comp.nus.edu.sg/~youy/'>Yang You</a>. Prior to that, I earned my Bachelor's and Master's degrees from Northwestern Polytechnical University (NWPU) in 2019 and 2022, respectively. During my graduate studies, I was fortunate to collaborate with Dr. <a href='https://sites.google.com/site/liunian228/'>Nian Liu</a> under the supervision of Prof. <a href='https://scholar.google.com.hk/citations?user=xrqsoesAAAAJ&hl=zh-CN&oi=ao'>Junwei Han</a>.
+
+
+I am a Postdoctoral Fellow at The Hong Kong University of Science and Technology (HKUST), working with Prof. <a href='https://www.cse.ust.hk/~weiwa/index.html'>Wei Wang</a>. I am also a Visiting Researcher at Zhejiang University, where I work closely with Prof. <a href='https://scholar.google.com.hk/citations?hl=zh-CN&user=Ljk2BvIAAAAJ'>Chunhua Shen</a> and Prof. <a href='https://scholar.google.com.hk/citations?hl=zh-CN&user=FaOqRpcAAAAJ'>Hao Chen</a>. I received my Ph.D. from the School of Computing, National University of Singapore (NUS) in March 2026, where I was advised by Prof. <a href='https://www.comp.nus.edu.sg/~youy/'>Yang You</a>.
+
+
+
+
+<!-- Prior to that, I earned my Bachelor's and Master's degrees from Northwestern Polytechnical University (NWPU) in 2019 and 2022, respectively. During my graduate studies, I was fortunate to collaborate with Dr. <a href='https://sites.google.com/site/liunian228/'>Nian Liu</a> under the supervision of Prof. <a href='https://scholar.google.com.hk/citations?user=xrqsoesAAAAJ&hl=zh-CN&oi=ao'>Junwei Han</a>. -->
 
 
 My research interest includes **Efficient AI, Dynamic Models and Model-system Co-design**. I have published more than 20 papers at the top international AI conferences and journals with <a href='https://scholar.google.com.hk/citations?user=aocj89kAAAAJ&hl=zh-CN'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.
